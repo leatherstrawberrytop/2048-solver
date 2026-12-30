@@ -74,7 +74,7 @@ pull requests.
 Two files in `public/` prove ownership of the site, so don't delete or rename
 them:
 
-- `google5b6bb9bd1ccb2c91.html` verifies the site in Google Search Console.
+- `google5b6bb9bd1ccb2c91.html` and `google37d28ba55b4697cc.html` verify the site in Google Search Console.
 - `cf8f6ad0743e566de2373f8686f74d2e.txt` is the [IndexNow](https://www.indexnow.org)
   key. With it, Bing, Yandex and other IndexNow engines can be told about a
   changed page straight away instead of waiting for a crawl:
